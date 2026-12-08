@@ -1,0 +1,29 @@
+:root { --bg:#0f1220; --card:#181c30; --line:#2a3050; --txt:#e8eaf6; --mut:#8e94b8; --acc:#6c7bff; --red:#ff5d6c; --grn:#3ddc97; }
+* { box-sizing: border-box; }
+body { margin:0; font-family: system-ui, "Noto Sans Devanagari", sans-serif; background:var(--bg); color:var(--txt); }
+header { padding:20px 28px; border-bottom:1px solid var(--line); }
+header h1 { margin:0; font-size:20px; } header p { margin:4px 0 0; color:var(--mut); font-size:13px; }
+main { max-width:1000px; margin:0 auto; padding:24px; display:grid; gap:24px; }
+.card { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:20px; }
+.card h2 { margin:0 0 14px; font-size:16px; }
+.row { display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+.spacer { flex:1; }
+button, select, input, textarea { font:inherit; color:var(--txt); background:#10132a; border:1px solid var(--line); border-radius:8px; padding:8px 12px; }
+button { cursor:pointer; } button:hover { border-color:var(--acc); }
+button.primary { background:var(--acc); border-color:var(--acc); color:#fff; }
+button.rec { background:var(--red); border-color:var(--red); color:#fff; }
+button.danger { color:var(--red); }
+button.sm { padding:4px 10px; font-size:13px; }
+#status { font-size:13px; color:var(--mut); }
+#status.live { color:var(--grn); }
+#live { margin-top:14px; min-height:120px; max-height:260px; overflow:auto; background:#10132a; border:1px solid var(--line); border-radius:10px; padding:14px; line-height:1.6; }
+#live .line { margin-bottom:6px; } #live .partial { color:var(--mut); font-style:italic; }
+table { width:100%; border-collapse:collapse; margin-top:12px; font-size:14px; }
+th, td { text-align:left; padding:10px 8px; border-bottom:1px solid var(--line); vertical-align:top; }
+th { color:var(--mut); font-weight:500; font-size:12px; text-transform:uppercase; }
+td.text { width:50%; white-space:pre-wrap; word-break:break-word; }
+.tag { font-size:11px; padding:2px 8px; border-radius:99px; background:#252a4a; color:var(--mut); }
+dialog { background:var(--card); color:var(--txt); border:1px solid var(--line); border-radius:14px; padding:20px; width:min(520px, 92vw); }
+dialog::backdrop { background:rgba(0,0,0,.6); }
+dialog textarea { width:100%; min-height:130px; margin:10px 0; }
+.pager { display:flex; gap:10px; align-items:center; justify-content:flex-end; margin-top:12px; color:var(--mut); font-size:13px; }

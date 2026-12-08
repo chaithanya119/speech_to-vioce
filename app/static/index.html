@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Speech to Text — Hindi + English</title>
+<link rel="stylesheet" href="/style.css">
+</head>
+<body>
+<header>
+  <h1>🎙️ Real-time Speech to Text</h1>
+  <p>Multilingual (Hindi + English) · Whisper (open-source) · PostgreSQL</p>
+</header>
+<main>
+  <section class="card">
+    <h2>Live transcription</h2>
+    <div class="row">
+      <button id="recBtn" class="primary">● Start recording</button>
+      <select id="lang">
+        <option value="auto">Auto-detect (Hindi + English)</option>
+        <option value="hi">Hindi / Hinglish</option>
+        <option value="en">English</option>
+      </select>
+      <span id="status">Idle</span>
+      <span class="spacer"></span>
+      <button id="clearBtn" class="sm">Clear view</button>
+    </div>
+    <div id="live"><span class="partial">Transcript will appear here…</span></div>
+  </section>
+
+  <section class="card">
+    <div class="row">
+      <h2 style="margin:0">History</h2>
+      <input id="search" placeholder="Search…" style="width:220px">
+      <span class="spacer"></span>
+      <button id="addBtn" class="sm">+ Add manually</button>
+    </div>
+    <table>
+      <thead><tr><th>#</th><th>Text</th><th>Lang</th><th>Dur</th><th>Created</th><th></th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table>
+    <div class="pager">
+      <span id="count"></span>
+      <button id="prev" class="sm">‹ Prev</button>
+      <button id="next" class="sm">Next ›</button>
+    </div>
+  </section>
+</main>
+
+<dialog id="dlg">
+  <h3 id="dlgTitle" style="margin:0">Edit</h3>
+  <textarea id="dlgText"></textarea>
+  <div class="row">
+    <input id="dlgLang" placeholder="Language (e.g. hi, en)" style="width:200px">
+    <span class="spacer"></span>
+    <button id="dlgCancel">Cancel</button>
+    <button id="dlgSave" class="primary">Save</button>
+  </div>
+</dialog>
+<script src="/app.js"></script>
+</body>
+</html>
